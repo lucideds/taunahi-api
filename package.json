@@ -1,0 +1,33 @@
+{
+  "name": "taunahi-api",
+  "version": "1.0.0",
+  "description": "Unofficial API client for Taunahi remote control",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "example": "tsx examples/example.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucideds/taunahi-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/lucideds/taunahi-api/issues"
+  },
+  "homepage": "https://github.com/lucideds/taunahi-api#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "typescript": "^5.9.3",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.21.0"
+  }
+}
